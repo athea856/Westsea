@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    main {
+        background: palegreen;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        button {
+            font-size: 1.5em;
+            font-weight: bold;
+            letter-spacing: -2px;
+            padding: 12px 18px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: 2px 5px 2px rgb(8, 95, 20);
+
+            transition: all 0.5s;
+
+            &:hover {
+                letter-spacing: 1px;
+                color: rgb(13, 156, 68);
+            }
+
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: rgb(5, 61, 8);
+        }
+    }
+</style>
+
+<body>
+    <main>
+        <h1 id="helloText">
+            Click one of these buttons:
+        </h1>
+
+        <button onclick="Hello()">
+            Hello!
+        </button>
+        <button onclick="Annyeong()">
+            Annyeong!
+        </button>
+        <button onclick="NiHao()">
+            Ni Hao!
+        </button>
+    </main>
+
+    <script>
+        function Hello() {
+            let helloText = document.querySelector('#helloText')
+            helloText.innerHTML = 'Hello!';
+            console.log(helloText)
+        }
+        function Annyeong() {
+            let helloText = document.querySelector('#helloText')
+            helloText.innerHTML = 'Annyeong!';
+            console.log(helloText)
+        }
+        function NiHao() {
+            let helloText = document.querySelector('#helloText')
+            helloText.innerHTML = 'Ni Hao!';
+            console.log(helloText) 
+        }
+
+    </script>
+</body>
+
+</html>
